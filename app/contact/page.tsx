@@ -43,8 +43,8 @@ export default function Contact() {
     {
       icon: EnvelopeIcon,
       title: 'Email',
-      value: 'quinesmsajob@gmail.com',
-      link: 'mailto:quinesmsajob@gmail.com',
+      value: 'quinesmsamain@gmail.com',
+      link: 'mailto:quinesmsamain@gmail.com',
       emoji: '📧'
     },
     {
@@ -119,8 +119,8 @@ export default function Contact() {
                 <div className="flex space-x-3">
                   {[
                     { name: 'GitHub', url: 'https://github.com/quinesmsa', emoji: '💫', color: 'bg-gray-100 hover:bg-gray-200 text-gray-700' },
-                    { name: 'LinkedIn', url: '#', emoji: '✨', color: 'bg-blue-100 hover:bg-blue-200 text-blue-700' },
-                    { name: 'Instagram', url: '#', emoji: '🌸', color: 'bg-pink-100 hover:bg-pink-200 text-pink-700' }
+                    { name: 'LinkedIn', url: 'https://www.linkedin.com/in/quinesmsa/', emoji: '✨', color: 'bg-blue-100 hover:bg-blue-200 text-blue-700' },
+                    { name: 'Instagram', url: 'https://www.instagram.com/quinesmsa/', emoji: '🌸', color: 'bg-pink-100 hover:bg-pink-200 text-pink-700' }
                   ].map((social) => (
                     <a
                       key={social.name}

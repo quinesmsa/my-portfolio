@@ -37,7 +37,7 @@ export default function Home() {
             {/* Student Badge */}
             <div className="inline-flex items-center px-6 py-3 rounded-full bg-white/80 backdrop-blur-sm border border-pink-200 shadow-lg mb-8">
               <AcademicCapIcon className="w-5 h-5 text-pink-500 mr-2" />
-              <span className="text-sm text-gray-600 font-medium">Information Technology Student</span>
+              <span className="text-sm text-gray-600 font-medium">Tech enthusiast / aspiring developer</span>
               <SparklesIcon className="w-4 h-4 text-pink-400 ml-2" />
             </div>
 
@@ -54,9 +54,9 @@ export default function Home() {
 
             {/* Subtitle */}
             <p className="text-xl md:text-2xl text-gray-600 mb-8 max-w-3xl mx-auto leading-relaxed">
-              Passionate <span className="text-pink-500 font-semibold">IT Student</span> with a love for 
+              Aspiring <span className="text-pink-500 font-semibold">IT professional</span> with a passion for 
               <span className="text-purple-500 font-semibold"> creative coding</span> and 
-              <span className="text-rose-500 font-semibold"> beautiful design</span>. Turning ideas into elegant digital solutions.
+              <span className="text-rose-500 font-semibold"> UI/UX design</span>. Turning ideas into elegant digital solutions.
             </p>
 
             {/* CTA Buttons */}
@@ -83,12 +83,11 @@ export default function Home() {
               </Link>
             </div>
 
-            {/* Student Stats */}
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-2xl mx-auto">
+            {/* Student Stats - GPA removed */}
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-2xl mx-auto">
               {[
-                { number: "4.0", label: "GPA", emoji: "📚" },
                 { number: "2", label: "Projects", emoji: "💻" },
-                { number: "2026", label: "Graduation", emoji: "🎓" }
+                { number: "2026", label: "Graduated", emoji: "🎓" }
               ].map((stat, index) => (
                 <div key={index} className="text-center group">
                   <div className="text-3xl font-bold text-transparent bg-gradient-to-r from-pink-400 to-purple-400 bg-clip-text mb-2 group-hover:scale-110 transition-transform">
@@ -104,17 +103,17 @@ export default function Home() {
           </div>
         </section>
 
-        {/* Featured Technologies */}
+        {/* Featured Technologies - Git, Tailwind, TypeScript, Express removed */}
         <section className="py-20">
           <div className="text-center mb-12">
             <h2 className="text-3xl md:text-4xl font-bold text-gray-800 mb-4">Tech Stack</h2>
             <p className="text-gray-600">Technologies I love working with 💖</p>
           </div>
           
-          <div className="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 gap-4 max-w-4xl mx-auto">
+          <div className="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-4 gap-4 max-w-3xl mx-auto">
             {[
               'JavaScript', 'Python', 'React', 'Next.js', 'Node.js', 'HTML/CSS',
-              'MongoDB', 'Git', 'Tailwind', 'TypeScript', 'Express', 'MySQL'
+              'PHP', 'MySQL'
             ].map((tech) => (
               <div 
                 key={tech}
@@ -148,7 +147,7 @@ export default function Home() {
               </p>
               
               <div className="flex flex-wrap gap-3 mb-6">
-                {['React', 'Node.js', 'MongoDB', 'Express', 'Google Maps API', 'Payment Integration'].map((tech) => (
+                {['React', 'Node.js', 'PHP', 'Google Maps API', 'Payment Integration'].map((tech) => (
                   <span 
                     key={tech}
                     className="px-4 py-2 bg-pink-100 text-pink-700 rounded-full text-sm border border-pink-200 font-medium"

@@ -10,9 +10,9 @@ export default function Projects() {
     {
       id: 1,
       title: "RecyclifyPH - Waste Management Platform",
-      description: "Capstone Project: A beautiful platform connecting communities with recycling facilities. Features real-time tracking, educational resources, and eco-friendly payment integration.",
+      description: "Capstone Project: A comprehensive waste management platform connecting communities with recycling facilities. Features real-time tracking, educational resources, and payment integration for recyclable materials.",
       image: "/api/placeholder/600/400",
-      technologies: ["React", "Node.js", "MongoDB", "Express.js", "Google Maps API", "Payment Gateway"],
+      technologies: ["React", "Node.js", "MongoDB", "Express.js", "Google Maps API", "Payment Integration"],
       category: "capstone",
       githubUrl: "https://github.com/quinesmsa/recyclifyph",
       liveUrl: "https://recyclifyph.iteapp.site/",
@@ -22,68 +22,16 @@ export default function Projects() {
     },
     {
       id: 2,
-      title: "E-Commerce Store",
-      description: "Full-stack online store with beautiful shopping experience, user authentication, and secure payment integration.",
+      title: "School Management System",
+      description: "A modern school website with student portal, faculty management, and administrative features. Built with responsive design and user-friendly interface for educational institutions.",
       image: "/api/placeholder/600/400",
-      technologies: ["Next.js", "TypeScript", "Stripe", "PostgreSQL", "Tailwind"],
+      technologies: ["HTML", "CSS", "JavaScript", "PHP", "MySQL", "Bootstrap"],
       category: "web",
-      githubUrl: "https://github.com/quinesmsa/ecommerce-store",
-      liveUrl: "https://ecommerce-demo.vercel.app",
-      featured: false,
-      academic: false,
-      emoji: "🛍️"
-    },
-    {
-      id: 3,
-      title: "Task Management App",
-      description: "Collaborative task management application with beautiful UI, real-time updates, and team collaboration features.",
-      image: "/api/placeholder/600/400",
-      technologies: ["React", "Firebase", "Material-UI", "Context API"],
-      category: "web",
-      githubUrl: "https://github.com/quinesmsa/task-manager",
-      liveUrl: "https://taskmanager-demo.vercel.app",
-      featured: false,
-      academic: false,
-      emoji: "📝"
-    },
-    {
-      id: 4,
-      title: "Machine Learning Model",
-      description: "Python-based ML model for image classification with beautiful visualization and intuitive interface.",
-      image: "/api/placeholder/600/400",
-      technologies: ["Python", "TensorFlow", "Keras", "NumPy", "Pandas"],
-      category: "ml",
-      githubUrl: "https://github.com/quinesmsa/ml-image-classifier",
-      liveUrl: "#",
-      featured: false,
+      githubUrl: "https://github.com/quinesmsa/school-website",
+      liveUrl: "https://school-website-delta-six.vercel.app/",
+      featured: true,
       academic: true,
-      emoji: "🤖"
-    },
-    {
-      id: 5,
-      title: "Mobile Weather App",
-      description: "Cross-platform mobile application for weather forecasting with beautiful animations and user-friendly design.",
-      image: "/api/placeholder/600/400",
-      technologies: ["React Native", "Expo", "Weather API", "Chart.js"],
-      category: "mobile",
-      githubUrl: "https://github.com/quinesmsa/weather-app",
-      liveUrl: "#",
-      featured: false,
-      academic: false,
-      emoji: "☀️"
-    },
-    {
-      id: 6,
-      title: "Database Management System",
-      description: "University project: Beautiful relational database system with elegant UI and efficient queries.",
-      image: "/api/placeholder/600/400",
-      technologies: ["SQL", "PostgreSQL", "Python", "Flask"],
-      category: "academic",
-      githubUrl: "https://github.com/quinesmsa/database-project",
-      liveUrl: "#",
-      featured: false,
-      academic: true,
-      emoji: "🗃️"
+      emoji: "🏫"
     }
   ]
 
@@ -91,10 +39,7 @@ export default function Projects() {
     { id: 'all', name: 'All Projects', emoji: '💫' },
     { id: 'capstone', name: 'Capstone', emoji: '🌟' },
     { id: 'featured', name: 'Featured', emoji: '⭐' },
-    { id: 'web', name: 'Web Dev', emoji: '🌐' },
-    { id: 'ml', name: 'ML/AI', emoji: '🤖' },
-    { id: 'mobile', name: 'Mobile', emoji: '📱' },
-    { id: 'academic', name: 'Academic', emoji: '🎓' }
+    { id: 'web', name: 'Web Development', emoji: '🌐' }
   ]
 
   const filteredProjects = projects.filter(project => {
@@ -113,7 +58,7 @@ export default function Projects() {
             My <span className="bg-gradient-to-r from-pink-400 to-purple-400 bg-clip-text text-transparent">Projects</span>
           </h1>
           <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-            A collection of creative projects that showcase my passion for beautiful design and elegant code ✨
+            A showcase of my real projects that demonstrate my skills and passion for development ✨
           </p>
         </section>
 
@@ -136,7 +81,7 @@ export default function Projects() {
         </div>
 
         {/* Projects Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-7xl mx-auto">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
           {filteredProjects.map(project => (
             <div 
               key={project.id}
@@ -249,41 +194,97 @@ export default function Projects() {
           </div>
         )}
 
-        {/* Capstone Project Highlight */}
-        <div className="mt-16 bg-gradient-to-r from-green-100 to-emerald-100 backdrop-blur-sm border border-green-200 rounded-3xl p-8 max-w-4xl mx-auto shadow-lg">
-          <div className="flex items-center mb-4">
-            <div className="w-3 h-3 bg-green-400 rounded-full mr-3 animate-pulse"></div>
-            <span className="text-green-600 font-semibold flex items-center">
-              <SparklesIcon className="w-4 h-4 mr-2" />
-              Capstone Project Highlight
-            </span>
+        {/* Projects Highlight Section */}
+        <div className="mt-16 space-y-8 max-w-4xl mx-auto">
+          {/* RecyclifyPH Highlight */}
+          <div className="bg-gradient-to-r from-green-100 to-emerald-100 backdrop-blur-sm border border-green-200 rounded-3xl p-8 shadow-lg">
+            <div className="flex items-center mb-4">
+              <div className="w-3 h-3 bg-green-400 rounded-full mr-3 animate-pulse"></div>
+              <span className="text-green-600 font-semibold flex items-center">
+                <SparklesIcon className="w-4 h-4 mr-2" />
+                Capstone Project Highlight
+              </span>
+            </div>
+            
+            <h3 className="text-2xl font-bold text-gray-800 mb-4">RecyclifyPH - Making a Beautiful Difference 🌍</h3>
+            <p className="text-gray-600 mb-6 leading-relaxed">
+              My capstone project, RecyclifyPH, addresses the growing waste management challenges in the Philippines 
+              with an elegant and user-friendly solution. This platform connects communities with recycling facilities, 
+              promotes environmental awareness with beautiful design, and provides real-time tracking of waste collection services. 
+              It represents my commitment to using technology for social and environmental impact while maintaining aesthetic excellence.
+            </p>
+            
+            <div className="flex space-x-4">
+              <a 
+                href="https://recyclifyph.iteapp.site/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="bg-gradient-to-r from-green-400 to-emerald-500 text-white px-6 py-3 rounded-xl font-semibold hover:shadow-lg hover:shadow-green-500/30 transition-all transform hover:scale-105"
+              >
+                🌟 Visit RecyclifyPH
+              </a>
+              <a 
+                href="https://github.com/quinesmsa/recyclifyph"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="border border-green-300 text-green-600 px-6 py-3 rounded-xl font-semibold hover:bg-green-50 transition-all transform hover:scale-105"
+              >
+                View Source Code
+              </a>
+            </div>
           </div>
-          
-          <h3 className="text-2xl font-bold text-gray-800 mb-4">RecyclifyPH - Making a Beautiful Difference 🌍</h3>
-          <p className="text-gray-600 mb-6 leading-relaxed">
-            My capstone project, RecyclifyPH, addresses the growing waste management challenges in the Philippines 
-            with an elegant and user-friendly solution. This platform connects communities with recycling facilities, 
-            promotes environmental awareness with beautiful design, and provides real-time tracking of waste collection services. 
-            It represents my commitment to using technology for social and environmental impact while maintaining aesthetic excellence.
-          </p>
-          
-          <div className="flex space-x-4">
-            <a 
-              href="https://recyclifyph.iteapp.site/"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="bg-gradient-to-r from-green-400 to-emerald-500 text-white px-6 py-3 rounded-xl font-semibold hover:shadow-lg hover:shadow-green-500/30 transition-all transform hover:scale-105"
-            >
-              🌟 Visit RecyclifyPH
-            </a>
-            <a 
-              href="https://github.com/quinesmsa"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="border border-green-300 text-green-600 px-6 py-3 rounded-xl font-semibold hover:bg-green-50 transition-all transform hover:scale-105"
-            >
-              View Source Code
-            </a>
+
+          {/* School Website Highlight */}
+          <div className="bg-gradient-to-r from-blue-100 to-indigo-100 backdrop-blur-sm border border-blue-200 rounded-3xl p-8 shadow-lg">
+            <div className="flex items-center mb-4">
+              <div className="w-3 h-3 bg-blue-400 rounded-full mr-3 animate-pulse"></div>
+              <span className="text-blue-600 font-semibold flex items-center">
+                <SparklesIcon className="w-4 h-4 mr-2" />
+                Academic Project Highlight
+              </span>
+            </div>
+            
+            <h3 className="text-2xl font-bold text-gray-800 mb-4">School Management System 🏫</h3>
+            <p className="text-gray-600 mb-6 leading-relaxed">
+              A comprehensive school website designed to streamline educational institution operations. Features include 
+              student portals, faculty management, course information, and administrative tools. Built with responsive 
+              design to ensure accessibility across all devices, making education management more efficient and user-friendly.
+            </p>
+            
+            <div className="flex space-x-4">
+              <a 
+                href="https://school-website-delta-six.vercel.app/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="bg-gradient-to-r from-blue-400 to-indigo-500 text-white px-6 py-3 rounded-xl font-semibold hover:shadow-lg hover:shadow-blue-500/30 transition-all transform hover:scale-105"
+              >
+                🎓 Visit School Website
+              </a>
+              <a 
+                href="https://github.com/quinesmsa/school-website"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="border border-blue-300 text-blue-600 px-6 py-3 rounded-xl font-semibold hover:bg-blue-50 transition-all transform hover:scale-105"
+              >
+                View Source Code
+              </a>
+            </div>
+          </div>
+        </div>
+
+        {/* More Projects Coming Soon */}
+        <div className="text-center mt-16">
+          <div className="bg-white/80 backdrop-blur-sm border border-pink-200 rounded-3xl p-8 max-w-2xl mx-auto">
+            <h3 className="text-2xl font-bold text-gray-800 mb-4">More Projects Coming Soon! 💫</h3>
+            <p className="text-gray-600 mb-6">
+              I'm constantly working on new projects and learning new technologies. 
+              Stay tuned for more exciting developments!
+            </p>
+            <div className="flex justify-center space-x-4 text-3xl">
+              <span>✨</span>
+              <span>🌸</span>
+              <span>💕</span>
+            </div>
           </div>
         </div>
       </div>
